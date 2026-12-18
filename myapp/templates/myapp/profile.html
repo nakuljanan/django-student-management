@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+</head>
+<body>
+
+    <h2>My Profile</h2>
+
+    <p>Username: {{ request.user.username }}</p>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        <label>Email:</label>
+        <input type="email" name="email"
+               value="{{ request.user.email }}" required>
+
+        <button type="submit">Update Profile</button>
+    </form>
+
+    <br>
+    <a href="{% url 'home' %}">Back to Home</a>
+
+</body>
+</html>

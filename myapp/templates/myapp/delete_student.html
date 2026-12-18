@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Delete Student</title>
+</head>
+<body>
+    <h1>Delete Student</h1>
+
+    <p>Are You Sure Want to Delete {{student.name}}?</p>
+    <form method="POST">
+        {%csrf_token%}
+
+        <button type="submit">Yes, Delete</button>
+    </form>
+    <a href="{url 'home'%}">Cancel</a>
+    
+</body>
+</html>
